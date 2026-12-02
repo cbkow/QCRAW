@@ -1,0 +1,67 @@
+QCRAW - End User License Agreement
+
+Last updated: December 1, 2026
+
+Copyright (c) 2026 cbkow. All rights reserved.
+
+By installing or using QCRAW ("the Software") you agree to these terms. If
+you do not agree, do not install or use it.
+
+1.  License. cbkow grants you a limited, non-exclusive, non-transferable
+    license to install and use the Software, free of charge, for your own
+    purposes. You may make the archival or backup copies the law permits.
+    You receive no other right to reproduce or distribute the Software.
+
+2.  What you may not do. You may not distribute, sell, sublicense, rent,
+    loan or lease the Software or any part of it. You may not reverse
+    engineer, decompile or disassemble the Software or any library it
+    contains, nor otherwise attempt to discover its source code or the
+    camera file formats it reads, except where the law expressly gives you
+    that right despite this clause.
+
+3.  Third-party components. The Software contains software libraries of
+    third parties ("Suppliers"), including camera makers' decoding
+    libraries, in the form their owners supply them. They are for use with
+    the Software only. The notices that go with them are in the file
+    "Third-Party Notices" shipped with the Software.
+
+4.  Other software of the camera makers. If you need other software of a
+    camera maker to work with your footage, you must obtain it under a
+    valid license from that maker and use it under the license agreement
+    that accompanies it.
+
+5.  Ownership. cbkow and its Suppliers keep all right, title and interest
+    in the Software and the libraries it contains, including all
+    intellectual property rights. The Software is licensed, not sold.
+
+6.  No warranty. THE SOFTWARE IS PROVIDED "AS IS". TO THE EXTENT THE LAW
+    ALLOWS, CBKOW AND ITS SUPPLIERS DISCLAIM ALL WARRANTIES, EXPRESS OR
+    IMPLIED, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS
+    FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. The Software is a
+    viewing tool: it never changes your camera originals, and you remain
+    responsible for your footage and your backups.
+
+7.  Limit of liability. TO THE EXTENT THE LAW ALLOWS, NEITHER CBKOW NOR ITS
+    SUPPLIERS ARE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL OR
+    CONSEQUENTIAL DAMAGES, OR FOR LOST PROFITS OR LOST DATA, ARISING FROM
+    THE SOFTWARE OR ITS USE. THE TOTAL LIABILITY OF CBKOW AND ITS SUPPLIERS
+    TOGETHER IS LIMITED TO FIFTY U.S. DOLLARS (US$50).
+
+8.  No certification. The Software is not certified, endorsed or
+    guaranteed by any camera maker. Camera and format names are used only
+    to say which files the Software reads; they are trademarks of their
+    owners.
+
+9.  Export. You may not export or re-export the Software contrary to the
+    export laws that apply to you, including those of the United States.
+
+10. Termination. This license ends if you break it; you must then stop
+    using the Software and remove it. cbkow may stop distributing or
+    updating the Software at any time.
+
+11. Law. This license is governed by the laws of the State of New York,
+    USA, without regard to its conflict-of-law rules; mandatory consumer
+    rights of your own country stay untouched.
+
+12. Updates. The Software may check the Internet for new versions. It
+    sends no personal information when it does.
